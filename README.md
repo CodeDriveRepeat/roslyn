@@ -86,3 +86,5 @@ Visit [Roslyn Architecture Overview](https://docs.microsoft.com/en-us/dotnet/csh
 ### .NET Foundation
 
 This project is part of the [.NET Foundation](http://www.dotnetfoundation.org/projects) along with other projects like [the .NET Runtime](https://github.com/dotnet/runtime/).
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/roslyn)
